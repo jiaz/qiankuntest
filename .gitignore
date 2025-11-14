@@ -1,0 +1,5 @@
+node_modules/
+*.log
+host/dist/
+nav-ssr/dist/
+content-ssr/dist/
