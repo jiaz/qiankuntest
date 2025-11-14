@@ -1,0 +1,9 @@
+{
+  "name": "qiankuntest",
+  "private": true,
+  "workspaces": [
+    "host",
+    "nav-ssr",
+    "content-ssr"
+  ]
+}
